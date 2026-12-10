@@ -2,6 +2,10 @@
 
 ## Unreleased (2026-11-14)
 
+### Fixed (2026-12-05, found by a scan of effect names against the 0.10.7 game; not yet tested in game)
+- Gravitational Mastery's 10% faster movement now works (move_speed; movement_percent did nothing).
+- A passive's electricity resistance used the damage type name 'electric', which the game does not know; it is now 'electricity'.
+
 ### Added
 - Custom sound effects for 10 abilities (Stable Audio, built from Noise Alchemy / Dark Fantasy Studio reference sounds; credit in the mod description). Mod combat sounds are new to Soulash 2, so please report any ability that plays no sound.
 - Rare encounter Starwatch Circle (desert) with a recruitable Celestial Cartographer.

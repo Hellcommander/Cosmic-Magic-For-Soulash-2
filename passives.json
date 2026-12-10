@@ -116,7 +116,7 @@
 				"value": "cosmic_magic_gravity"
 			},
 			{
-				"effect": "movement_percent",
+				"effect": "move_speed",
 				"value": -0.1
 			}
 		],
@@ -170,7 +170,7 @@
 			},
 			{
 				"effect": "damage_type_reduction",
-				"value": "electric",
+				"value": "electricity",
 				"secondary_value": 0.15
 			},
 			{
