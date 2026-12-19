@@ -65,8 +65,9 @@
 				"value": 0.15
 			},
 			{
-				"effect": "armor_percent",
-				"value": 0.12
+				"effect": "damage_type_reduction",
+				"value": "physical",
+				"secondary_value": 0.12
 			},
 			{
 				"effect": "on_attack_stack",
@@ -78,7 +79,7 @@
 				"secondary_value": 0.25
 			}
 		],
-		"description": "+15% health. +12% armor. Your attacks apply a stack of Cosmic Charge. 25% fire resistance."
+		"description": "+15% health. 12% physical damage reduction. Your attacks apply a stack of Cosmic Charge. 25% fire resistance."
 	},
 	{
 		"id": "cosmic_magic_kinetic_harvest",

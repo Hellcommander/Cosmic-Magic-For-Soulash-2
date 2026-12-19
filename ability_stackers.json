@@ -28,5 +28,21 @@
 		"apply_caster": false,
 		"duration": 4,
 		"description": "Warped gravity slows movement by 0.025 turn per stack, up to 8. Lasts 4 turns if not refreshed."
+	},
+	{
+		"id": "cosmic_magic_starfire_fracture",
+		"name": "Starfire Fracture",
+		"image": 1,
+		"effects": [
+			{
+				"effect": "resistance_percent",
+				"value": -0.05,
+				"secondary_value": "physical"
+			}
+		],
+		"max_stacks": 1,
+		"duration": 3,
+		"apply_caster": false,
+		"description": "Physical resistance reduced by 5% for 3 turns."
 	}
 ]
